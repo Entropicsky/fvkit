@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fvkit"
+version = "0.4.0"
+description = "Lightweight formal verification toolkit: smart routing, trust ledger, code mutation, blind claimcheck, concurrency trace replay, and privacy scrubbing."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+z3 = ["z3-solver==5.5.0.0"]
+
+[project.scripts]
+fvkit = "fvkit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/answerrocket/fvkit"
+Repository = "https://github.com/answerrocket/fvkit"
+
+[tool.setuptools.packages.find]
+include = ["fvkit*"]
