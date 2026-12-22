@@ -1,6 +1,6 @@
 # Agent Prompting Playbook: Lightweight Formal Verification (`fvkit`)
 
-Works with Claude Code, Codex, Gemini CLI, Cursor, or any CLI coding agent on Python 3.12+ (`uv` optional for `z3-solver==5.5.0.0`). Repo: <https://github.com/answerrocket/fvkit>.
+Works with Claude Code, Codex, Gemini CLI, Cursor, or any CLI coding agent on Python 3.12+ (`uv` optional for `z3-solver==5.5.0.0`). Repo: <https://github.com/Entropicsky/fvkit>.
 
 ## 6-Line Glossary
 

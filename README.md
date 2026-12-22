@@ -17,7 +17,7 @@ Requires **Python 3.12+** (zero required third-party dependencies for the CLI). 
 
 ```bash
 # 0. Clone and optionally install in editable mode
-git clone https://github.com/answerrocket/fvkit.git
+git clone https://github.com/Entropicsky/fvkit.git
 cd fvkit
 # optional: pip install -e .  (provides global `fvkit` CLI)
 

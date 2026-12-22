@@ -18,8 +18,8 @@ z3 = ["z3-solver==5.5.0.0"]
 fvkit = "fvkit.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/answerrocket/fvkit"
-Repository = "https://github.com/answerrocket/fvkit"
+Homepage = "https://github.com/Entropicsky/fvkit"
+Repository = "https://github.com/Entropicsky/fvkit"
 
 [tool.setuptools.packages.find]
 include = ["fvkit*"]
